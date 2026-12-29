@@ -12,3 +12,7 @@ jobs:
           python-version: "3.12"
       - name: Syntax of the scripts
         run: python -m py_compile scripts/*.py
+      - name: Unit tests
+        run: |
+          pip install pytest requests
+          pytest -q
